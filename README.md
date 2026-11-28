@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Feature Banner -->
-  <img src="assets/feature_banner.jpg" alt="Tug of War: Mathematics Feature Banner" width="100%" />
+  <img src="https://github.com/user-attachments/assets/a14c308d-26a3-4127-a99b-dfc05771c96b" alt="Math Learn: Tug of War" width="100%" />
 
   # 🪢 Tug of War: Mathematics
   **Learn Math Through Fast & Fun Tug-of-War Battles!**
@@ -47,10 +47,10 @@ Whether playing head-to-head with a friend on the same screen or challenging an 
       <td align="center"><b>2-Player Face-Off</b></td>
     </tr>
     <tr>
-      <td><img src="assets/screen_1_modes.jpg" alt="Choose Your Mode" width="200"/></td>
-      <td><img src="assets/screen_2_battles.jpg" alt="Fast Math Battles" width="200"/></td>
-      <td><img src="assets/screen_3_levels.jpg" alt="100 Exciting Levels" width="200"/></td>
-      <td><img src="assets/screen_4_team_vs_team.jpg" alt="Team 1 vs Team 2" width="200"/></td>
+      <td><img src="https://github.com/user-attachments/assets/ddf3839b-38d8-4857-9fc5-400e7fceda37" alt="Choose Your Mode" width="200"/></td>
+      <td><img src="https://github.com/user-attachments/assets/81a2ef64-dfb1-4017-ab31-549f29e373e2" alt="Fast Math Battles" width="200"/></td>
+      <td><img src="https://github.com/user-attachments/assets/105d7d96-5937-4c7b-ad41-ec0e21864995" alt="100 Exciting Levels" width="200"/></td>
+      <td><img src="https://github.com/user-attachments/assets/ae9a78cd-b6aa-4ac4-b37b-8fa33b0e01e4" alt="Team 1 vs Team 2" width="200"/></td>
     </tr>
     <tr>
       <td align="center"><b>Challenge Smart AI</b></td>
@@ -59,10 +59,10 @@ Whether playing head-to-head with a friend on the same screen or challenging an 
       <td align="center"><b>Safe For Kids</b></td>
     </tr>
     <tr>
-      <td><img src="assets/screen_5_ai_mode.jpg" alt="Challenge Smart AI" width="200"/></td>
-      <td><img src="assets/screen_6_victory.jpg" alt="Earn Stars & Trophies" width="200"/></td>
-      <td><img src="assets/screen_7_settings.jpg" alt="Easy Game Controls" width="200"/></td>
-      <td><img src="assets/screen_8_privacy.jpg" alt="100% Safe For Kids" width="200"/></td>
+      <td><img src="https://github.com/user-attachments/assets/de6978bb-24a0-4ff3-9e6f-c1821ded408a" alt="Challenge Smart AI" width="200"/></td>
+      <td><img src="https://github.com/user-attachments/assets/531496e7-2661-4494-bf44-4d1ecbcf50c1" alt="Earn Stars & Trophies" width="200"/></td>
+      <td><img src="https://github.com/user-attachments/assets/78761edb-f83f-450b-896b-0906539ee10b" alt="Easy Game Controls" width="200"/></td>
+      <td><img src="https://github.com/user-attachments/assets/71daed08-841e-4277-8d0f-0777d4ad065b" alt="100% Safe For Kids" width="200"/></td>
     </tr>
   </table>
 </div>
@@ -75,25 +75,6 @@ Whether playing head-to-head with a friend on the same screen or challenging an 
 2. **Pick a Level:** Start from Level 1 and work your way up to Level 100.
 3. **Solve & Pull:** Look at the math equation on your side of the screen, enter the correct answer on the keypad, and press the green checkmark (`✓`).
 4. **Win the Match:** Each right answer pulls the rope toward your side. Pull the knot past your marker before time runs out to win!
-
----
-
-## 📂 Repository Folder Structure
-
-```text
-tug-of-war-mathematics/
-├── assets/
-│   ├── feature_banner.jpg          # Google Play Store Feature Graphic (1024x500)
-│   ├── screen_1_modes.jpg          # Display Screenshot 1
-│   ├── screen_2_battles.jpg        # Display Screenshot 2
-│   ├── screen_3_levels.jpg         # Display Screenshot 3
-│   ├── screen_4_team_vs_team.jpg   # Display Screenshot 4
-│   ├── screen_5_ai_mode.jpg        # Display Screenshot 5
-│   ├── screen_6_victory.jpg        # Display Screenshot 6
-│   ├── screen_7_settings.jpg       # Display Screenshot 7
-│   └── screen_8_privacy.jpg        # Display Screenshot 8
-└── README.md
-```
 
 ---
 
